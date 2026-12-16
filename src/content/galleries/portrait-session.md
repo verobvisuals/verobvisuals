@@ -1,10 +1,10 @@
 ---
 title: City Editorial
 category: Portraits
-description: "An editorial city session through stairwells, parking garages,
-  brick walls and crosswalks: moody tones, warm light, and a little bit of
-  edge."
-cover: ../../assets/uploads/E79F12E2-FDFC-4682-8BBC-C1FCEE8EE96B_1_105_c.jpeg
+description: >-
+  An editorial city session through stairwells, parking garages, brick walls and
+  crosswalks: moody tones, warm light, and a little bit of edge.
+cover: ../../assets/uploads/DSC_3500.jpeg
 featured: false
 hidden: false
 order: 2
