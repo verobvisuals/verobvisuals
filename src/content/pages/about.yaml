@@ -1,14 +1,16 @@
 heading: Hi, I'm *Veronica*
 photo: ../../assets/uploads/46DE4FB6-6412-4023-9150-6CF0C3DF9185_1_102_o-1.jpeg
 photo_alt: Veronica Butriy, the photographer behind Verobvisuals
-intro: I'm Veronica, a portrait photographer based in Northeast Ohio, serving
-  the Cleveland area and beyond. Through Verobvisuals, I capture seniors,
-  couples, friends, and meaningful milestones. I love finding the little
-  moments, genuine expressions, and unique details that make every person and
-  experience worth remembering.
+intro: >-
+  I'm Veronica, a portrait photographer based in Northeast Ohio, serving the
+  Cleveland area and beyond. Through Verobvisuals, I capture seniors, couples,
+  friends, and meaningful milestones. I love finding the little moments, genuine
+  expressions, and unique details that make every person and experience worth
+  remembering.
 sections:
   - title: How it started
-    text: Photography started as a creative outlet for me, a way to capture the
+    text: >-
+      Photography started as a creative outlet for me, a way to capture the
       people and moments I cared about. My brother was my biggest supporter from
       the very beginning. He always believed in my work and encouraged me to
       take my art beyond my camera roll and into the real world. Along with the
@@ -18,14 +20,17 @@ sections:
       encouragement, and today I'm so grateful to create images that people love
       and keep for years to come.
   - title: My style
-    text: My style is a mix of natural moments, creative direction, and attention to
+    text: >-
+      My style is a mix of natural moments, creative direction, and attention to
       the little details. I love using beautiful light, interesting locations,
       and natural interactions to create images that feel personal rather than
-      overly posed. Whether it's a senior session, couples portraits, or photos
-      with friends, I want every gallery to reflect the people in it and the
-      memories they're making.
+      overly posed. I also love the clean, editorial look of studio sessions,
+      with bold lighting, simple backdrops, and a more polished feel. Whether
+      it's a senior session, a studio shoot, or photos with friends, I want
+      every gallery to reflect the people in it and the memories they're making.
   - title: What to expect
-    text: From your first inquiry to the moment you receive your photos, I want the
+    text: >-
+      From your first inquiry to the moment you receive your photos, I want the
       entire experience to feel easy, personal, and fun. We’ll start by
       discussing your vision, choosing a location, and planning the details of
       your session, including outfits if you’d like guidance. During the shoot,
@@ -35,7 +40,8 @@ sections:
       deliver a final gallery you can relive and share with the people who
       matter most.
   - title: The little things that inspire me
-    text: I’m inspired by golden-hour light, unexpected places, and the genuine
+    text: >-
+      I’m inspired by golden-hour light, unexpected places, and the genuine
       connection between people. My favorite moments are the ones that happen
       naturally, like the quiet glances and real laughs that show up when no one
       is trying too hard. I love exploring new creative ideas, experimenting
@@ -43,6 +49,6 @@ sections:
       worth keeping. Those little details are what make photography so special
       to me.
 second_photo: ../../assets/uploads/1B2EF307-5073-4592-AD95-A630AAD2CA4C_1_102_a.jpeg
-seo_description: Meet Veronica Butriy of Verobvisuals, a Northeast Ohio
-  photographer capturing authentic moments for seniors, couples, friends, and
-  milestones.
+seo_description: >-
+  Meet Veronica Butriy of Verobvisuals, a Northeast Ohio photographer capturing
+  authentic moments for seniors, couples, friends, and milestones.
