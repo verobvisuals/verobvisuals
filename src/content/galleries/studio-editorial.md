@@ -5,7 +5,7 @@ description: >-
   A clean, editorial studio session with professional lighting, simple
   backdrops, and a more polished, fashion-inspired feel.
 cover: ../../assets/uploads/49DE1CA1-A9BB-4436-9381-EBBB8FC4FC8B_1_105_c.jpeg
-featured: false
+featured: true
 hidden: false
 order: 2
 photos:
