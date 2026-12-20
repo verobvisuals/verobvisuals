@@ -4,7 +4,7 @@ category: Portraits
 description: >-
   A clean, editorial studio session with professional lighting, simple
   backdrops, and a more polished, fashion-inspired feel.
-cover: ../../assets/uploads/49DE1CA1-A9BB-4436-9381-EBBB8FC4FC8B_1_105_c.jpeg
+cover: ../../assets/uploads/5063F40B-D7C3-4D2E-8F8B-7876A3ABE3CB_1_105_c.jpeg
 featured: true
 hidden: false
 order: 2
