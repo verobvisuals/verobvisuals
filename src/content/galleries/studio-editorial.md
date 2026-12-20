@@ -17,4 +17,5 @@ photos:
   - image: ../../assets/uploads/88A53BA5-356F-4605-9DD5-55712BFAC88C_1_105_c.jpeg
   - image: ../../assets/uploads/5FAC8249-D8FA-47D7-AAF0-F435ECEE4BC3_1_105_c.jpeg
   - image: ../../assets/uploads/5CA2DF99-B0E4-4310-B35C-4A09F5A8338F_1_105_c.jpeg
+  - image: ../../assets/uploads/7CBDC993-7957-4C84-B547-1EE679178BE9_1_105_c.jpeg
 ---
