@@ -5,7 +5,7 @@ description: >-
   A sunny winter afternoon by the lake: wooden bridges, a quiet dock and soft
   golden light, for photos that feel relaxed, playful and full of love.
 cover: ../../assets/uploads/80978A17-8942-4803-9486-C213DBF002C6-1.jpeg
-featured: false
+featured: true
 hidden: false
 photos:
   - image: ../../assets/uploads/6D922AE0-4C67-4607-A335-A5120C901FA6.jpeg
