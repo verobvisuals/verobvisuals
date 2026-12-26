@@ -7,6 +7,7 @@ description: >-
 cover: ../../assets/uploads/80978A17-8942-4803-9486-C213DBF002C6-1.jpeg
 featured: true
 hidden: false
+order: 3
 photos:
   - image: ../../assets/uploads/6D922AE0-4C67-4607-A335-A5120C901FA6.jpeg
   - image: ../../assets/uploads/BA3157B3-8281-4303-A78C-251BA3777332.jpeg
